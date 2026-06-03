@@ -1,0 +1,19 @@
+This folder is the restored frontend taken from:
+E:\ekoserp-run (2).zip
+
+It is intended to preserve the latest KPI Dashboard / Main Dashboard UI
+snapshot from that ZIP, separate from the older repo state.
+
+Run:
+start.cmd
+
+Default URL:
+http://localhost:3005
+
+Notes:
+- This is frontend-only.
+- It includes the latest UI files from the ZIP such as:
+  - app/page.js
+  - components/dashboard/Dashboard.jsx
+  - components/reports/KpiDashboard.jsx
+- Login/API behavior depends on the mock routes already present under app/api.
